@@ -1,0 +1,21 @@
+spring:
+ application:
+   name: todo-service
+ rabbitmq:
+   host: ${SPRING_RABBITMQ_HOST:rabbitmq}
+   port: ${SPRING_RABBITMQ_PORT:5672}
+   username: ${SPRING_RABBITMQ_USERNAME:guest}
+   password: ${SPRING_RABBITMQ_PASSWORD:guest}
+
+server:
+ port: 8081
+
+rabbitmq:
+ exchange: todos.exchange
+ queue: todos.processing
+ routing-key: todo.created
+
+logging:
+ level:
+   com.example: DEBUG
+   org.springframework.amqp: DEBUG

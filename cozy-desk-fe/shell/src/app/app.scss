@@ -1,0 +1,83 @@
+/* ─── global page ─── */
+:host {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #fffbeb;
+  color: #78350f;
+}
+
+/* ─── header bar ─── */
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+  background: #fef9c3;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  border-bottom-left-radius: 18px;
+  border-bottom-right-radius: 18px;
+}
+
+.brand {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #854d0e;
+  letter-spacing: -0.01em;
+}
+
+/* ─── nav area ─── */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-link {
+  padding: 6px 14px;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #78350f;
+  text-decoration: none;
+  background: #fde68a;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.nav-link:hover {
+  background: #fcd34d;
+}
+
+.nav-link:active {
+  transform: scale(0.95);
+}
+
+.nav-btn {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  color: #78350f;
+  background: #fde68a;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.nav-btn:hover {
+  background: #fcd34d;
+}
+
+.nav-btn:active {
+  transform: scale(0.95);
+}
+
+/* ─── main content ─── */
+.main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 16px;
+}

@@ -1,0 +1,18 @@
+<header class="top">
+  <div class="brand">🌼 My tiny notes app</div>
+
+  @if (auth.token$ | async; as token) {
+    <nav class="nav-links">
+      <a routerLink="/todo_fe" class="nav-link">Notes</a>
+      <button class="nav-btn" (click)="logout()">Logout</button>
+    </nav>
+  } @else {
+    <nav class="nav-links">
+      <a routerLink="/auth" class="nav-link">Login</a>
+    </nav>
+  }
+</header>
+
+<main class="main">
+  <router-outlet></router-outlet>
+</main>
